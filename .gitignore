@@ -1,0 +1,23 @@
+# Sensitive scripts and local automation
+scripts/
+scripts.ps1
+*.ps1
+
+# Secrets and environment files
+.env
+.env.*
+*.secret
+*.secrets
+*.key
+*.pem
+*.pfx
+*.crt
+
+# Azure and cloud credential artifacts
+.azure/
+*.publishsettings
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
